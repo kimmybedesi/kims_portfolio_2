@@ -1,0 +1,583 @@
+body {
+  cursor: url('https://cdn.custom-cursor.com/db/23678/32/color-pixels-saturn-and-ufo-cursor.png'), auto;
+  }
+
+link:hover,
+a:hover {
+  cursor: url('https://cdn.custom-cursor.com/db/23677/32/color-pixels-saturn-and-ufo-pointer.png'), pointer;
+}
+/* HAMBURGER ICON */
+.hamburger {
+  display: none;
+  font-size: 32px;
+  cursor: pointer;
+  color: white;
+  padding: 10px;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1001;
+  transition: transform 0.3s ease;
+  font-family: 'Mea Culpa', cursive;
+}
+
+.hamburger:hover {
+  transform: scale(1.2);
+}
+
+/* MOBILE NAV MENU */
+.nav-links {
+  list-style: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.95);
+  position: fixed;
+  top: 70px;
+  right: 0;
+  width: 60%;
+  max-width: 300px;
+  padding: 20px;
+  z-index: 1000;
+  transform: translateX(100%);
+  transition: transform 0.4s ease;
+  font-family: 'Libertinus', serif;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.nav-links.open {
+  transform: translateX(0%);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.nav-links li {
+  margin: 15px 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: hotpink;
+}
+
+/* Show hamburger on mobile */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .navigation {
+    display: none; /* Hide original full nav */
+  }
+}
+
+.container {
+  padding: 0px;
+  justify-content: space-between;
+  align-items: center;
+  }
+
+.container1 {
+  top: 0;
+  text-align: center;
+  margin: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  width: 1275px;
+  overflow: hidden;
+  padding: 10px;
+  
+}
+
+.container2 {
+  top: 0;
+  text-align: center;
+  margin: auto;
+  background: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  width: 1275px;
+  padding: 10px;
+  
+}
+
+.container3 {
+  top: 0;
+  text-align: center;
+  margin: auto;
+  background: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  width: 1275px;
+  padding: 10px;
+  background-image: url(https://www.transparenttextures.com/patterns/stardust.png);
+  
+}
+
+.container4 {
+  color: white;
+  padding: 30px;
+  text-align: center;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  width: 1275px;
+  background-image: url(https://img.freepik.com/premium-photo/abstract-background-black-sky-white-stars_418128-849.jpg);
+
+}
+
+.btn {
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  margin: 10px;
+  background-color:rgb(37, 37, 37);
+  color: white;
+  border: none;
+  min-height:30px; 
+  min-width: 100px;
+
+}
+
+.message {
+  width: 500px;
+  height: 150px;
+}
+
+.username {
+  width: 500px;
+  height: 20px;
+}
+
+.email-input {
+  width: 500px;
+  height: 20px;
+}
+
+.btn:hover {
+background-color:rgb(55, 7, 94);
+min-height:35px; 
+min-width: 105px;
+transition: 0.75s;
+}
+
+.container5 {
+  color: white;
+  padding: 30px;
+  text-align: center;
+  width: 1275px;
+}
+
+.header {
+  text-align: center;
+  font-family: serif;
+  color: white;
+  max-width: 100%;
+  font-size: 45px;
+}
+
+.myvideo {
+ position: top;
+ margin: 0;
+ height: 100%;
+ width: 100%;
+ 
+}
+
+.aboutme {
+  color:white;
+}
+
+.intro {
+  color: rgb(130, 128, 133)
+}
+
+ul {
+  background: #000000;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+
+li {
+  display: inline-flex;
+  margin-right: 20px;
+    
+}
+
+
+.skills {
+  color: hotpink;
+  
+}
+
+.profilepic {
+  width: 150px;
+  height: 150px;
+  border: solid 15px rgb(0, 0, 0);
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  
+}
+
+.logo{
+  float: left;
+  width: 40%;
+  margin-top: 5px;
+ }
+
+ .logo:hover {
+  width: 41%;
+  transition: 0.75s;
+ }
+
+ .contact {
+  margin-top: 0px;
+  float: right;
+ }
+
+ .email {
+  height: 70%;
+  width: auto;
+ }
+
+ .email:hover {
+  height: 78%;
+  transition: 0.75s;
+ }
+
+ .contact {
+  height: 70%;
+  width: auto;
+  }
+
+  .contact:hover {
+    height: 78%;
+    transition: 0.75s;
+  }
+
+  .call {
+  height: 70%;
+  width: auto;
+  }
+
+  .call:hover {
+    height: 78%;
+    transition: 0.75s;
+  }
+ 
+  
+.navigation {
+  position: fixed;
+  bottom: 0;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  width: 96%;
+  padding: 10px;
+  margin-left: 20px;
+  overflow: hidden;
+    
+}
+
+.button {
+  width: 12%;
+  height: 25px;
+  border: none;
+  background-color: #36383b;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  justify-content: center;
+  align-items: center;
+  padding:2px 2px;
+  color: rgb(0, 0, 0);
+      
+}
+
+.button:hover {
+  width: 15%;
+  height: 35px;
+  transition: 0.75s;
+}
+
+
+body {
+        background-color: rgb(0, 0, 0);
+    }
+
+#clickable-text {
+  color: rgb(255, 255, 255);
+  
+}
+
+#clickable-text:hover {
+  color: hotpink;
+  font-size: 18px;
+  transition: 0.75s
+  
+}
+
+#clickable-text.clicked {
+  color: rgb(116, 112, 109);
+  
+}
+
+#clickable-text2 {
+  color: rgb(255, 255, 255);
+  font-family: serif;
+}
+
+#clickable-text2:hover {
+  color: rgb(7, 161, 161);
+  font-family: serif;
+  font-size: 18px;
+  transition: 0.75s;
+}
+
+#clickable-text2.clicked {
+  color: rgb(56, 56, 56)
+  
+}
+
+#project-text {
+  color: rgb(255, 255, 255);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+#project-text:hover {
+  color: hotpink;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 18px;
+  transition: 0.75s;
+}
+
+.p {
+    background-color: #ffffff;
+    width: 200px;
+    height: 200px;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 100%;
+
+}
+
+.projects {
+  text-align: center;
+  font-family: serif;
+  color: white;
+  width: 100%;
+  font-size: 45px;
+} 
+
+.h2 {
+  font-size: 45px;
+}
+
+.project-grid {
+    display:grid;
+    justify-content: center;
+    background-color: rgb(0, 0, 0);
+    background-image: url("assets/—Pngtree—purple transparent rotating celestial galaxy_5480337.png");
+    background-repeat: no-repeat;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    max-height: 100%;
+    max-width: 120%;
+    gap: 5px;
+    padding: 5px;
+    margin: 10px;
+    margin-top: 30px;
+    
+        
+}
+
+.grid-item {
+  background-color: rgb(20, 14, 14);
+  color: white;
+  display: flex; /* was block */
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 200px;
+  overflow: hidden;
+  padding: 10px;
+  margin: 20px;
+  border-radius: 20%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s;
+  text-align: center;
+}
+
+.grid-item:hover {
+    background-color: rgb(41, 41, 41);
+    transition: 0.75s;
+    transform: translateY(-10px)
+}
+
+.grid-pic {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 20%;
+}
+
+
+.facebook {
+  width: 100%; 
+}
+
+.facebook:hover {
+  width: 110%;
+  transition: 0.75s;
+}
+
+.linkedin {
+  width: 100%; 
+}
+
+.linkedin:hover {
+  width: 110%;
+  transition: 0.75s;
+
+}
+
+.instagram {
+  width: 100%;
+  
+}
+
+.instagram:hover {
+  width: 110%;
+  transition: 0.75s;
+
+}
+
+
+
+.copyright {
+font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+
+
+/* RESPONSIVE WEB DESIGN? */
+
+
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+    padding: 5px;
+  }
+
+  .container, .container1, .container2, .container3, .container4, .container5 {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .grid-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .grid-item {
+    width: 200px;
+    margin-bottom: 1rem;
+  }
+
+  .myvideo {
+    width: 100%;
+    height: auto;
+  }
+
+  .profilepic {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .button {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+    padding: 0.5rem;
+  }
+
+  .container,
+  .container1,
+  .container2,
+  .container3,
+  .container4,
+  .container5 {
+    padding: 1rem;
+  }
+
+   .project-grid {
+    grid-template-columns: 1fr;
+    place-items: center;
+    width: 200px
+  }
+
+  .grid-item {
+    width: 200px;
+    height: 200px;
+  }
+
+  .button {
+    width: 100%;
+    font-size: 1rem;
+  }
+
+  .profilepic {
+    width: 120px;
+    height: 120px;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-item {
+    width: 200px;
+    ;
+  }
+}
+
+/* Desktops */
+@media (min-width: 1025px) {
+  .project-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-item {
+    width: 200px;
+    height: 200px;
+  }
+}
